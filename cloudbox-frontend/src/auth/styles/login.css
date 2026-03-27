@@ -1,0 +1,169 @@
+/* PAGE BACKGROUND */
+
+.login-container {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+            135deg,
+            #f7f8fc,
+            #eef0f6
+    );
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* CARD */
+
+.login-card {
+    width: 380px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    box-shadow:
+            0 10px 25px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+/* LOGO */
+
+.login-logo {
+    font-size: 26px;
+    font-weight: bold;
+
+    color: #4a4e73;
+
+    margin-bottom: 15px;
+}
+
+/* TITLE */
+
+.login-card h2 {
+    margin-bottom: 6px;
+}
+
+.login-subtitle {
+    color: #6b7280;
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+/* FORM */
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+}
+
+.login-form label {
+    font-size: 14px;
+
+    margin-bottom: 6px;
+
+    font-weight: 600;
+}
+
+/* INPUT */
+
+.login-form input {
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ddd;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+}
+
+/* PASSWORD */
+
+.password-wrapper {
+    position: relative;
+}
+
+.eye-icon {
+    position: absolute;
+
+    right: 12px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    cursor: pointer;
+
+    color: gray;
+}
+
+/* OPTIONS */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+}
+
+.forgot {
+    color: #4a4e73;
+    cursor: pointer;
+}
+
+/* BUTTON */
+
+.login-btn-main {
+    background: #22c55e;
+
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.login-btn-main:hover {
+    background: #16a34a;
+}
+
+/* REGISTER */
+
+.register-text {
+    margin-top: 18px;
+
+    font-size: 14px;
+}
+
+.register-link {
+    color: #4a4e73;
+
+    font-weight: 600;
+
+    margin-left: 6px;
+
+    cursor: pointer;
+}

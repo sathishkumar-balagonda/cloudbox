@@ -1,0 +1,151 @@
+/* PAGE BACKGROUND */
+
+.register-container {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+            135deg,
+            #f7f8fc,
+            #eef0f6
+    );
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* CARD */
+
+.register-card {
+    width: 400px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    box-shadow:
+            0 10px 25px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+/* LOGO */
+
+.register-logo {
+    font-size: 26px;
+    font-weight: bold;
+
+    color: #4a4e73;
+
+    margin-bottom: 15px;
+}
+
+/* TITLE */
+
+.register-card h2 {
+    margin-bottom: 6px;
+}
+
+.register-subtitle {
+    color: #6b7280;
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+/* FORM */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+}
+
+.register-form label {
+    font-size: 14px;
+
+    margin-bottom: 6px;
+
+    font-weight: 600;
+}
+
+/* INPUT */
+
+.register-form input {
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ddd;
+
+    margin-bottom: 15px;
+
+    font-size: 14px;
+}
+
+/* PASSWORD */
+
+.password-wrapper {
+    position: relative;
+}
+
+.eye-icon {
+    position: absolute;
+
+    right: 12px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    cursor: pointer;
+
+    color: gray;
+}
+
+/* BUTTON */
+
+.register-btn-main {
+    background: #22c55e;
+
+    color: white;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.register-btn-main:hover {
+    background: #16a34a;
+}
+
+/* LOGIN LINK */
+
+.login-text {
+    margin-top: 18px;
+
+    font-size: 14px;
+}
+
+.login-link {
+    color: #4a4e73;
+
+    font-weight: 600;
+
+    margin-left: 6px;
+
+    cursor: pointer;
+}
